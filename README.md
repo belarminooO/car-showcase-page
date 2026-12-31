@@ -59,9 +59,6 @@ Bootstrap provides the grid and the basic components. The identity comes from cu
   <a href="preview/demo.mp4">Click here to watch/download the video demo »</a>
 </div>
 
-> [!NOTE]
-> This is a student exercise. It is not an official page and has no connection with Mansory or the car brands shown. Names, logos and pictures belong to their owners.
-
 ### Built With
 
 * ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
