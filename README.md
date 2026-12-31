@@ -27,7 +27,7 @@
         <li><a href="#features--key-highlights">Features & Key Highlights</a></li>
       </ul>
     </li>
-    <li><a href="#architecture">Architecture</a></li>
+    <li><a href="#page-structure">Page Structure</a></li>
     <li><a href="#lessons-learned">Lessons Learned</a></li>
     <li>
       <a href="#getting-started">Getting Started</a>
@@ -128,8 +128,8 @@ Bootstrap provides the grid and the basic components. The identity comes from cu
 
 ---
 
-<!-- ARCHITECTURE -->
-## Architecture
+<!-- PAGE STRUCTURE -->
+## Page Structure
 
 ```mermaid
 flowchart TD
