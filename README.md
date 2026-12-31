@@ -47,22 +47,20 @@
 <!-- ABOUT THE PROJECT -->
 ## About The Project
 
+**Car Showcase Page** is a landing page for a car tuning brand. It presents the cars in a large carousel, the brands that are prepared, some numbers about the company and the limited editions for sale, and it ends with a contact form.
+
+The project was developed from scratch in **2024** for the *Multimedia Content Production (Produção de Conteúdos Multimédia)* course at **[ISEL (Instituto Superior de Engenharia de Lisboa)](https://www.isel.pt/)**. The goal was to transform a visual idea into a real page, with semantic HTML, a consistent identity and a layout that works on a large screen and on a phone.
+
+Bootstrap provides the grid and the basic components. The identity comes from custom CSS: the clipped edge of the carousel, the diagonal cards, the animated menu button and the section titles.
+
 <div align="center">
-  <img src="preview/home.png" alt="Home page" width="800">
+  <a href="preview/demo.mp4"><img src="preview/demo.webp" alt="Car Showcase Page: carousel and sections" width="800"></a>
   <br>
-  <em>Home page</em>
+  <a href="preview/demo.mp4">Click here to watch/download the video demo »</a>
 </div>
-
-This repository contains **Car Showcase Page**, an academic project developed from scratch in **2024** for the *Multimedia Content Production (Produção de Conteúdos Multimédia)* course at **[ISEL (Instituto Superior de Engenharia de Lisboa)](https://www.isel.pt/)**.
-
-The primary goal of this project is to build a complete responsive page from a visual idea, with semantic HTML and custom CSS on top of Bootstrap.
 
 > [!NOTE]
 > This is a student exercise. It is not an official page and has no connection with Mansory or the car brands shown. Names, logos and pictures belong to their owners.
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
----
 
 ### Built With
 
@@ -76,11 +74,58 @@ The primary goal of this project is to build a complete responsive page from a v
 
 ### Features & Key Highlights
 
-**Full-width Carousel:** three pictures with captions and a clipped lower edge.
+**Full-width Carousel:** three pictures with captions, controls and a clipped lower edge.
 
-**Responsive Navigation:** the menu becomes an animated button on small screens.
+<div align="center">
+  <img src="preview/home.png" alt="Home page" width="800">
+  <br>
+  <em>Home page</em>
+</div>
 
-**Content Sections:** specialisations, statistics with progress bars and cars for sale.
+**Brand Cards:** each specialisation has a logo with a diagonal cut and a short description.
+
+<div align="center">
+  <img src="preview/specialization.png" alt="Specialization" width="800">
+  <br>
+  <em>Specialization</em>
+</div>
+
+**Company in Numbers:** text and progress bars about the services.
+
+<div align="center">
+  <img src="preview/about-us.png" alt="About us" width="800">
+  <br>
+  <em>About us</em>
+</div>
+
+**Cars for Sale:** a gallery of limited editions, aligned in a responsive grid.
+
+<div align="center">
+  <img src="preview/cars-for-sale.png" alt="Cars for sale" width="800">
+  <br>
+  <em>Cars for sale</em>
+</div>
+
+**Contact:** form and footer with links to the social networks.
+
+<div align="center">
+  <img src="preview/contact.png" alt="Contact and footer" width="800">
+  <br>
+  <em>Contact and footer</em>
+</div>
+
+**Designed for Phones Too:** the menu becomes an animated button, and the cards are placed one below the other.
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center"><img src="preview/mobile-home.png" alt="Home" width="190"><br><em>Home</em></td>
+      <td align="center"><img src="preview/mobile-menu.png" alt="Open menu" width="190"><br><em>Open menu</em></td>
+      <td align="center"><img src="preview/mobile-brands.png" alt="Brands" width="190"><br><em>Brands</em></td>
+      <td align="center"><img src="preview/mobile-cars.png" alt="Cars" width="190"><br><em>Cars</em></td>
+    </tr>
+  </table>
+</div>
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -97,6 +142,15 @@ flowchart TD
     A --> F[Cars for sale]
 ```
 
+| Section | Main techniques |
+| --- | --- |
+| Navigation | Bootstrap navbar, animated menu button, dropdown |
+| Carousel | Bootstrap carousel, `clip-path`, captions |
+| Specialization | Flexbox cards with a diagonal cut |
+| About us | Grid and progress bars |
+| Cars for sale | Responsive card grid |
+| Contact | Form and footer |
+
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ---
@@ -106,6 +160,8 @@ flowchart TD
 
 * **Bootstrap is a base, not a design:** custom CSS gives the page its own identity.
 * **Image weight matters:** the banner pictures were reduced from 7680 to 1920 pixels, so the page opens much faster.
+* **Small screens show the problems:** captions and logos that looked good on a computer covered the pictures on a phone, and needed their own rules.
+* **Shapes without images:** `clip-path` creates the diagonal cuts with one line of CSS.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 

@@ -72,8 +72,15 @@
     height: 100%;
     background: linear-gradient(rgba(255,137,120,70));
 }
+/* fundo claro para o texto se ler por cima do carro */
 .carousel-caption{ 
-    bottom: 8%; 
+    left: 50%;
+    right: auto;
+    bottom: 12%;
+    transform: translateX(-50%);
+    padding: 12px 30px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.85);
 }
 .carousel-item {
     transition: transform 1.5s ease-in-out; 
@@ -242,4 +249,37 @@
 }
 #cars-for-sale{
     margin-bottom: 10cap;
+}
+
+
+/* CONTACT */
+.contact-logo {
+    max-width: 420px;
+    width: 80%;
+    margin-bottom: 20px;
+}
+
+
+/* ecrãs pequenos */
+@media (max-width: 767px) {
+    .carousel-item {
+        min-height: 0;
+    }
+    .carousel-item img {
+        height: 45vh;
+        width: 100%;
+        object-fit: contain;
+    }
+    .skill-card {
+        height: auto;
+        min-height: 200px;
+        align-items: stretch;
+    }
+    .skill-text {
+        height: auto;
+        padding: 15px 10px 15px 15px;
+    }
+    .skill-icon {
+        height: auto;
+    }
 }
